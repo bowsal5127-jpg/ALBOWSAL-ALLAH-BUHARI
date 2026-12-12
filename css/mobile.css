@@ -1,0 +1,65 @@
+@media (max-width: 991.98px) {
+  html,
+  body {
+    overflow-x: hidden;
+  }
+
+  .owl-carousel.home-slider {
+    height: auto;
+  }
+
+  .owl-carousel.home-slider .slider-item {
+    height: auto;
+  }
+
+  .owl-carousel.home-slider .slider-item .slider-text {
+    display: flex;
+    height: auto;
+    min-height: 0;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 20px 0 40px;
+  }
+
+  .owl-carousel.home-slider .slider-item .slider-text .one-forth {
+    position: relative;
+    inset: auto;
+    order: 0;
+    width: 100%;
+    padding: 28px 15px 24px;
+    text-align: center;
+  }
+
+  .owl-carousel.home-slider .slider-item .slider-text .one-forth .text {
+    position: static;
+    width: 100%;
+    transform: none;
+  }
+
+  .owl-carousel.home-slider .slider-item .slider-text .one-third {
+    position: relative;
+    order: 1;
+    z-index: 0;
+    width: calc(100% - 30px);
+    max-width: 560px;
+    height: auto !important;
+    min-height: 0;
+    aspect-ratio: 1;
+    margin: 0 auto;
+    background-position: center top !important;
+    background-size: cover !important;
+  }
+
+  .owl-carousel.home-slider .slider-item .slider-text .one-third .overlay {
+    opacity: 0;
+  }
+
+  .owl-carousel.home-slider .slider-item .slider-text h1 {
+    font-size: clamp(32px, 8vw, 40px);
+    line-height: 1.2;
+  }
+
+  .owl-carousel.home-slider .owl-dots {
+    bottom: 8px;
+  }
+}
