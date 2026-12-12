@@ -165,6 +165,26 @@
         .ftco-project .row > .col-md-8 { width: 66.6667%; }
         .ftco-project .row > .col-md-12 { width: 100%; }
       }
+      @media (max-width: 900px) {
+        .hero { min-height: auto; }
+        .home-slider, .slider-item, .slider-text { min-height: auto; }
+        .slider-text {
+          flex-direction: column;
+          align-items: center;
+          padding: 52px 0;
+        }
+        .hero .one-forth { width: 100%; padding: 0 12px 24px; }
+        .hero .one-third {
+          width: min(100% - 24px, 460px);
+          height: auto !important;
+          min-height: 0;
+          aspect-ratio: 1 / 1;
+          margin: 0 auto;
+          background-color: #000;
+          background-size: contain !important;
+          background-position: center !important;
+        }
+      }
     </style>
   </head>
   <body data-spy="scroll" data-target=".site-navbar-target" data-offset="300">
