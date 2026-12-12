@@ -71,7 +71,17 @@
       .slider-item { position: relative; }
       .slider-item:not(:first-child) { display: none; }
       .slider-text { min-height: 680px; align-items: center; }
-      .one-third { order: 2; width: 50%; height: 600px !important; min-height: 600px; border-radius: 12px; background-color: #242424; }
+      .one-third {
+        order: 2;
+        width: 50%;
+        height: 600px !important;
+        min-height: 600px;
+        border-radius: 12px;
+        background-color: #242424;
+        background-repeat: no-repeat !important;
+        background-size: cover !important;
+        background-position: center 18% !important;
+      }
       .one-third .overlay { display: none; }
       .one-forth { order: 1; width: 50%; padding: 45px 28px 45px 0; }
       .subheading { color: var(--accent); font-weight: 600; }
